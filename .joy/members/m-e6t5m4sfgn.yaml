@@ -1,0 +1,21 @@
+type: ai
+identity:
+  claude:
+    verify_key: c42a769f7ff90f74b47fe33e6d9e0c5af8d03bf8e46d597bf1aea34dee24afd6
+adapter: claude
+capabilities:
+- conceive
+- plan
+- design
+- implement
+- test
+- review
+- document
+- create
+- assign
+level: autonomous
+granted:
+  by: horst.schwarz@joydev.com
+  at: 2026-10-18T21:05:40.315228364Z
+  signature: cd86bdf3eec0c867654d16013098310efee987b41d83036469edff85fc9bf308e86c905768a232409778fbc9d958f89a669a917d25bd9a6bea4b275e8d863108
+updated: 2026-10-18T21:05:40.315420137Z

@@ -1,0 +1,10 @@
+type: person
+identity:
+  roland@joyint.com:
+    enrollment_verifier: 7772010f1f19684cc856993a9a6f40e107874054e6e3cbdd0d37367b1b737f6e:a0b4cb84434ba9d652958ce283435fa42da9b45186817d673ae6055a6017640d
+capabilities: all
+origin:
+  attester: horst.schwarz@joydev.com
+  signed_at: 2026-08-23T16:48:27.067807396Z
+  commit: e7da125413ef6ae338292fa08f80722c25f9beca
+updated: 2026-10-18T21:05:40.315420137Z

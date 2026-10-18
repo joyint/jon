@@ -1,0 +1,10 @@
+type: person
+identity:
+  philipp@joyint.com:
+    enrollment_verifier: 2c8c801a62d22ba365eee9f72b9d744b625091a4f0694b956cff00e7681d930b:1bab230bc8eedc45c7accabc9909fb2ce08f2301cc4f727bb40b8d5caa51ab87
+capabilities: all
+origin:
+  attester: horst.schwarz@joydev.com
+  signed_at: 2026-08-23T16:48:48.321933139Z
+  commit: e7da125413ef6ae338292fa08f80722c25f9beca
+updated: 2026-10-18T21:05:40.315420137Z
