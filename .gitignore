@@ -26,6 +26,5 @@ AGENTS.md
 .github/prompts/
 ### joy:end
 
-# Claude Code worktrees / generated AI config
 .claude/
 .DS_Store
